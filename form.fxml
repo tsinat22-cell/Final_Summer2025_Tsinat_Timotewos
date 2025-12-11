@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.geometry.Insets?>
+
+<GridPane fx:controller="app.Controller" hgap="10" vgap="10" xmlns:fx="http://javafx.com/fxml">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Full Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="fullNameField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Contact Number:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="contactField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Highest Education:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="educationBox" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Date:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="datePicker" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <Label text="Salary:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <TextField fx:id="salaryField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <ImageView fx:id="companyImage" fitHeight="80" fitWidth="200" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+    <Button text="Submit" onAction="#handleSubmit" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+    <Label fx:id="messageLabel" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+</GridPane>
